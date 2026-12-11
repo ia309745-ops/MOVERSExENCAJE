@@ -68,15 +68,8 @@
         { x: 1022, y: 614, img: 'vision-4', b: 'Articulación territorial', t: 'Conectar escalas, actores y estrategias de intervención.', from: 'r', d: 1 }];
       const cx = [503, 1417, 503, 1417], cy = [327, 327, 759, 759];
       return `<div class="t-title a a-up" style="--d:.1s">Nuestra visión y filosofía de trabajo</div>
-      <svg class="thr" viewBox="0 0 1920 1080" fill="none">
-        <path class="tp" d="M960 182 C 990 270 930 360 960 450 S 990 520 960 563 S 930 660 960 740 S 990 860 960 944" stroke="#C9CEF6" stroke-width="9" stroke-linecap="round" stroke-dasharray="1"/>
-        <path class="tp" d="M960 182 C 930 270 990 360 960 450 S 930 520 960 563 S 990 660 960 740 S 930 860 960 944" stroke="#5E17EB" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="1"/>
-        <path class="tp" d="M960 182 C 975 270 945 360 960 450 S 975 520 960 563 S 945 660 960 740 S 975 860 960 944" stroke="#FF751F" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 11"/></svg>
-      ${T.map(t => `<div class="tile snap f-${t.from}" style="left:${t.x}px;top:${t.y}px;--d:${t.d}s"><div class="ph" style="height:290px"><img src="${IMG(t.img)}" alt=""></div><div class="cap"><b>${t.b}</b>${t.t}</div></div>`).join('')}
-      <img class="hub a a-pop spin" style="--d:1.4s" src="${IMG('node-violet')}" alt="">`;
-    },
-    enter(el) { el.querySelectorAll('.thr .tp').forEach((p, i) => animatePath(p, { dur: 2200, delay: 700 + i * 200 })); },
-    leave(el) { el.querySelectorAll('.thr .tp').forEach(cancelPath); }
+      ${T.map(t => `<div class="tile snap f-${t.from}" style="left:${t.x}px;top:${t.y}px;--d:${t.d}s"><div class="ph" style="height:290px"><img src="${IMG(t.img)}" alt=""></div><div class="cap"><b>${t.b}</b>${t.t}</div></div>`).join('')}`;
+    }
   });
 
   /* ---------- 5 · Equipo ---------- */
@@ -139,9 +132,11 @@
       <div class="ripple" style="left:1060px;top:660px;width:640px;height:240px;--d:1.4s"></div><div class="ripple" style="left:1060px;top:660px;width:640px;height:240px;--d:2.4s"></div>
       <img class="a a-pop" style="left:992px;top:591px;width:768px;--d:.4s" src="${IMG('oval-map')}" alt="">
       <img class="a a-drop" style="left:1241px;top:260px;width:270px;--d:.9s" src="${IMG('pin-map')}" alt="">
-      <img class="a a-fade" style="left:1110px;top:510px;width:140px;--d:1.6s" src="${IMG('walker-1')}" alt="">
+      <img class="a a-fade" style="left:1012px;top:566px;height:272px;--d:1.4s" src="${IMG('walker-4')}" alt="">
+      <img class="a a-fade" style="left:1128px;top:510px;width:140px;--d:1.6s" src="${IMG('walker-1')}" alt="">
       <img class="a a-fade" style="left:1478px;top:536px;width:190px;--d:1.9s" src="${IMG('walker-2')}" alt="">
-      <img class="a a-fade" style="left:1262px;top:712px;width:210px;--d:2.2s" src="${IMG('walker-3')}" alt="">`
+      <img class="a a-fade" style="left:1262px;top:712px;width:210px;--d:2.2s" src="${IMG('walker-3')}" alt="">
+      <img class="a a-fade" style="left:1622px;top:650px;height:214px;--d:2.5s" src="${IMG('walker-5')}" alt="">`
   });
 
   /* ---------- 9 · Capacidades (nueva composición: 2×2 + bloque de comunicación) ---------- */
@@ -200,12 +195,12 @@
   S({
     id: 'estrategia', title: 'Una estrategia común, soluciones diferenciadas', sec: 3, cls: 's-est',
     html: () => {
-      const E = [['estado-qroo', 'Quintana Roo', 'Política de Movilidad con Perspectiva de Género, sistema de monitoreo y plan de implementación.', 15, 105],
-        ['estado-puebla', 'Puebla', 'Indicadores de género e inclusión y estudio de necesidades diferenciadas de movilidad.', 18, 462],
-        ['estado-edomex', 'Estado de México', 'Prevención del acoso sexual, movilidad del cuidado y actualización de la norma técnica de unidades de transporte.', 21, 802]];
+      const E = [['estado-qroo', 'Quintana Roo', 'Política de Movilidad con Perspectiva de Género, sistema de monitoreo y plan de implementación.', 15, 105, 0, 576, 384],
+        ['estado-puebla', 'Puebla', 'Indicadores de género e inclusión y estudio de necesidades diferenciadas de movilidad.', 18, 462, 386, 576, 324],
+        ['estado-edomex', 'Estado de México', 'Prevención del acoso sexual, movilidad del cuidado y actualización de la norma técnica de unidades de transporte.', 21, 802, 712, 617, 380]];
       return `<div class="lead"><h2 class="a a-left">Una estrategia común, soluciones diferenciadas.</h2><p class="a a-up" style="--d:.4s">Instrumentos aplicables contextualizados, responsables definidos y mecanismos de seguimiento.</p></div>
       <svg class="abs" style="left:0;top:0;width:1920px;height:1080px;pointer-events:none" viewBox="0 0 1920 1080"><path class="vt" d="M905 140 C 880 330, 930 420, 905 520 S 930 760, 905 900" fill="none" stroke="#C9CEF6" stroke-width="4" stroke-dasharray="1" stroke-linecap="round"/></svg>
-      ${E.map((s, i) => `<img class="ph snap f-r" style="left:1363px;top:${i * 360}px;height:360px;--d:${.4 + i * .3}s;object-fit:cover" src="${IMG(s[0])}" alt="${s[1]}">
+      ${E.map((s, i) => `<img class="ph snap f-r" style="left:1344px;top:${s[5]}px;width:${s[6]}px;height:${s[7]}px;--d:${.4 + i * .3}s" src="${IMG(s[0])}" alt="${s[1]}">
         <img class="a a-pop spin" style="left:883px;top:${s[4] + 20}px;width:44px;--d:${.8 + i * .4}s;z-index:3" src="${IMG('node-violet')}" alt="">
         <div class="st a a-left" style="top:${s[4]}px;--d:${.9 + i * .4}s" onclick="MV.go(${s[3]})"><b>${s[1]}</b><span>${s[2]}</span><em>Ver alcance →</em></div>`).join('')}`;
     },

@@ -251,9 +251,8 @@ body.mode-scroll #navL,body.mode-scroll #navR{display:none}
 .s-proc svg.link path{fill:none;stroke-linecap:round}
 
 /* 12 · estrategia común */
-.s-est .ph{position:absolute!important;left:1363px;width:557px;overflow:hidden}
+.s-est .ph{position:absolute!important;overflow:hidden;image-rendering:auto}
 .s-est .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
-.s-est .ph:hover img{transform:scale(1.07)}
 .s-est .st{position:absolute!important;left:945px;width:380px;cursor:pointer}
 .s-est .st b{display:block;font-size:30px;font-weight:800;color:var(--violet);margin-bottom:8px}
 .s-est .st span{font-size:19.5px;line-height:1.5;font-weight:600;color:var(--slate-d);display:block}
@@ -452,3 +451,4 @@ body.mode-scroll #navL,body.mode-scroll #navR{display:none}
 .pill button:hover:not(.on){background:rgba(255,255,255,.45)}
 .ibtn{color:#4b1fc9}
 .ibtn:hover{background:rgba(255,255,255,.55)}
+.s-est .foot.r{display:none}
