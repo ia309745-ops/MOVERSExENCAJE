@@ -175,7 +175,7 @@
       return `<div class="t-title a a-up">Infraestructura urbana para una movilidad verde y segura.</div>
       <div class="body a a-up" style="--d:.3s"><p>MOVERSE representa una oportunidad para incorporar la perspectiva de género, la inclusión social y la accesibilidad universal en la planificación, infraestructura y operación de los sistemas de movilidad urbana.</p><p>Nuestra participación consiste en aportar conocimiento técnico y metodológico para identificar desigualdades, reconocer necesidades diferenciadas y traducir los hallazgos en instrumentos, estrategias y herramientas que puedan ser apropiados por las instituciones.</p></div>
       ${B.map((b, i) => { const x = x0 + i * step; return piece({ x, y, w: bw, h: bh, f: {}, from: i === 1 ? 't' : (i ? 'r' : 'l'), d: .7 + i * .3, bg: 'var(--violet)', pad: 16, r: 22, html: `<div class="btn" style="height:100%">${b[0]}</div>` })
-        + `<img class="ico a a-pop" style="left:${x + bw + 40}px;top:${y - 6}px;--d:${1.5 + i * .25}s" src="assets/img/${b[1]}.svg" alt="">`
+        + `<img class="ico a a-pop" style="left:${x + bw + 40}px;top:${y - 6}px;--d:${1.5 + i * .25}s" src="${b[1]}.svg" alt="">`
         + `<p class="tx a a-up" style="left:${x}px;top:${y + bh + 34}px;--d:${1.9 + i * .3}s">${b[2]}</p>`; }).join('')}`;
     }
   });

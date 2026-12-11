@@ -1,11 +1,11 @@
 /* ============ MOVERSE · Encaje Territorial Urbano ============ */
-@font-face{font-family:'Montserrat';font-weight:400;font-style:normal;font-display:swap;src:url(../assets/fonts/montserrat-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Montserrat';font-weight:500;font-style:normal;font-display:swap;src:url(../assets/fonts/montserrat-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Montserrat';font-weight:600;font-style:normal;font-display:swap;src:url(../assets/fonts/montserrat-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Montserrat';font-weight:700;font-style:normal;font-display:swap;src:url(../assets/fonts/montserrat-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Montserrat';font-weight:800;font-style:normal;font-display:swap;src:url(../assets/fonts/montserrat-latin-800-normal.woff2) format('woff2')}
-@font-face{font-family:'Montserrat';font-weight:600;font-style:italic;font-display:swap;src:url(../assets/fonts/montserrat-latin-600-italic.woff2) format('woff2')}
-@font-face{font-family:'Montserrat';font-weight:700;font-style:italic;font-display:swap;src:url(../assets/fonts/montserrat-latin-700-italic.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-weight:400;font-style:normal;font-display:swap;src:url(montserrat-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-weight:500;font-style:normal;font-display:swap;src:url(montserrat-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-weight:600;font-style:normal;font-display:swap;src:url(montserrat-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-weight:700;font-style:normal;font-display:swap;src:url(montserrat-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-weight:800;font-style:normal;font-display:swap;src:url(montserrat-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-weight:600;font-style:italic;font-display:swap;src:url(montserrat-latin-600-italic.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-weight:700;font-style:italic;font-display:swap;src:url(montserrat-latin-700-italic.woff2) format('woff2')}
 
 :root{
   --slate:#4D6F81; --slate-d:#37505e; --violet:#5E17EB; --violet-d:#4a10bf; --plum:#520E70;
@@ -146,7 +146,7 @@ body.mode-scroll #navL,body.mode-scroll #navR{display:none}
 /* ============ LÁMINAS ============ */
 /* 1 · portada */
 .s-cover{background:#cfe3ee}
-.s-cover .bg{position:absolute!important;inset:-40px;background:url(../assets/img/cover-bg.webp) center/cover;animation:kb 28s ease-in-out infinite alternate}
+.s-cover .bg{position:absolute!important;inset:-40px;background:url(cover-bg.webp) center/cover;animation:kb 28s ease-in-out infinite alternate}
 @keyframes kb{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.12) translate(-26px,-14px)}}
 .s-cover .veil{position:absolute!important;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(255,255,255,.55),rgba(255,255,255,0) 65%)}
 .s-cover .logo{position:absolute!important;left:50%;top:0;width:150px;transform:translateX(-50%)}

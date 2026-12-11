@@ -1,6 +1,6 @@
 /* ===== utilidades compartidas ===== */
 window.MV = window.MV || { slides: [], sections: [], cur: -1, mode: 'pres' };
-const IMG = n => `assets/img/${n}.webp`;
+const IMG = n => `${n}.webp`;
 const esc = s => s;
 
 /* ---------- piezas que encajan (rompecabezas) ----------
